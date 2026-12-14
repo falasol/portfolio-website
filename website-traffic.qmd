@@ -1,0 +1,28 @@
+---
+title: "Website Traffic Analytics"
+description: "A Google Analytics 4 framework for understanding portfolio traffic, acquisition channels, and engagement."
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+---
+
+Portfolio analytics connects audience acquisition and on-site engagement to
+decisions about content and navigation. This framework uses Google Analytics 4
+(GA4) metrics to examine how visitors discover the site, which projects attract
+attention, and how audiences engage with the portfolio.
+
+## Measurement framework
+
+| Question | GA4 report | Measure |
+|---|---|---|
+| Where do visits originate? | Traffic acquisition | Sessions by session source / medium or default channel group |
+| Which content attracts attention? | Pages and screens | Views by page path, including project and résumé pages |
+| How engaged are visits? | Traffic acquisition | Engaged sessions and engagement rate |
+
+## Decisions
+
+Compare acquisition channels within the same date range. Review traffic to
+featured projects and the résumé page to decide whether the homepage needs
+clearer links. Consider total session volume and collection dates when
+interpreting channel and page differences.

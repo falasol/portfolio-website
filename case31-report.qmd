@@ -1,0 +1,157 @@
+---
+title: "Case 31 Credit Union Member Survey"
+subtitle: "Member perceptions of service"
+author: "Frank Renn"
+description: "A reproducible R analysis of service ratings and overall satisfaction in the Case 31 credit union member survey."
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+    code-summary: "View R code"
+    embed-resources: true
+execute:
+  message: false
+---
+
+## Decision
+
+Where should a credit union focus its next review of member service? This
+analysis compares four employee service ratings and summarizes overall
+member satisfaction to identify a strength to preserve and a topic for
+follow-up.
+
+```{r}
+#| label: survey-setup
+
+library(haven)
+suppressWarnings(library(ggplot2))
+
+survey <- read_sav("Case 31 Data_efcu_1.sav")
+
+service_labels <- c(
+  q3 = "Courteous",
+  q4 = "Helpful",
+  q5 = "Professional",
+  q6 = "Available"
+)
+rating_labels <- c("Excellent", "Good", "Average", "Poor", "Very poor")
+
+service_scores <- lapply(survey[names(service_labels)], function(item) {
+  scores <- as.numeric(item)
+  scores[scores %in% 1:5]
+})
+
+service_summary <- data.frame(
+  dimension = unname(service_labels),
+  responses = lengths(service_scores, use.names = FALSE),
+  mean_rating = vapply(service_scores, mean, numeric(1), USE.NAMES = FALSE)
+)
+service_summary <- service_summary[order(-service_summary$mean_rating), ]
+lowest_mean <- min(service_summary$mean_rating, na.rm = TRUE)
+lowest_items <- service_summary$dimension[which(service_summary$mean_rating == lowest_mean)]
+
+overall <- as.numeric(survey$q37)
+valid_overall <- overall[overall %in% 1:5]
+rating_counts <- tabulate(valid_overall, nbins = length(rating_labels))
+positive_count <- sum(rating_counts[1:2])
+positive_percent <- 100 * positive_count / length(valid_overall)
+
+rating_summary <- data.frame(
+  rating = rating_labels,
+  responses = rating_counts,
+  percent = sprintf("%.1f%%", 100 * rating_counts / length(valid_overall))
+)
+```
+
+## Findings
+
+**`r nrow(survey)` survey records.** Among respondents with a valid
+overall rating, **`r positive_count` of `r length(valid_overall)`
+(`r sprintf("%.1f%%", positive_percent)`)** rated the credit union
+Excellent or Good. `r service_summary$dimension[1]` had the highest
+mean service rating. The lowest mean was
+`r sprintf("%.2f", lowest_mean)` for `r paste(lowest_items, collapse = " and ")`.
+
+### Employee service
+
+```{r}
+#| label: fig-service-ratings
+#| fig-cap: "Mean employee service ratings among valid responses to each item."
+#| fig-alt: "Dot plot of the mean rating for each of four service dimensions, with values printed next to the dots."
+#| fig-width: 7.2
+#| fig-height: 3.2
+
+ggplot(
+  service_summary,
+  aes(x = mean_rating, y = reorder(dimension, mean_rating))
+) +
+  geom_point(color = "#0f766e", size = 3.7) +
+  geom_text(
+    aes(label = sprintf("%.2f", mean_rating)),
+    nudge_x = 0.12,
+    hjust = 0,
+    color = "#102a43",
+    size = 4.1
+  ) +
+  scale_x_continuous(breaks = 1:5, limits = c(1, 5.35)) +
+  labs(x = "Mean rating (1–5)", y = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(panel.grid.minor = element_blank(), panel.grid.major.y = element_blank())
+```
+
+```{r}
+#| label: service-table
+
+knitr::kable(
+  service_summary,
+  digits = 2,
+  col.names = c("Service dimension", "Valid responses", "Mean rating")
+)
+```
+
+### Overall rating
+
+```{r}
+#| label: rating-table
+
+knitr::kable(
+  rating_summary,
+  col.names = c("Rating", "Responses", "Share of valid responses")
+)
+```
+
+## Recommendation
+
+Preserve the behaviors behind the strongest rating and investigate
+availability as one of the two lowest-rated items. A short follow-up
+survey or interviews could identify specific barriers. Repeat the
+same rating items after making any changes so the next survey gives a
+comparable measure.
+
+The results describe this sample. The survey records alone give limited
+information about how representative respondents were. Mean ratings
+summarize ordinal response scales, and differences between items are
+descriptive.
+
+## Codebook
+
+| SPSS variable | Measure | Valid values used |
+|---|---|---|
+| `q3` | Employee courtesy | 1–5, with higher scores more favorable |
+| `q4` | Employee helpfulness | 1–5, with higher scores more favorable |
+| `q5` | Employee professionalism | 1–5, with higher scores more favorable |
+| `q6` | Employee availability | 1–5, with higher scores more favorable |
+| `q37` | Overall rating | 1 Excellent, 2 Good, 3 Average, 4 Poor, 5 Very poor |
+
+Service means use valid responses to each item independently. The
+overall rating denominator excludes code 6 (No opinion) and missing or
+out-of-range values. The favorable share is the count of Excellent and
+Good ratings divided by all valid overall ratings.
+
+## Reproducibility
+
+The input is `Case 31 Data_efcu_1.sav` from the Case 31 coursework. The
+report renders with Quarto and R using the `haven`, `ggplot2`, `knitr` and
+`rmarkdown` packages. With the SPSS file in the same directory as the source, run
+`quarto render case31-report.qmd`. The HTML displays aggregate results.

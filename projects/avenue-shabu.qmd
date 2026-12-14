@@ -1,0 +1,67 @@
+---
+title: "Avenue Shabu: Growth in Repeat Guests"
+description: "A restaurant loyalty and CRM launch plan connecting guest enrollment, repeat visits, and campaign measurement."
+date: 2026-10-23
+categories: [CRM, retention, customer analytics]
+format:
+  html:
+    theme: [cosmo, ../styles.scss]
+    toc: false
+    smooth-scroll: true
+---
+
+## Business question
+
+How can Avenue Shabu encourage guests to return while managing the cost
+of rewards and campaigns? This MSDM culminating experience project
+connects loyalty enrollment and customer communications with a plan to
+measure repeat visits using Toast data.
+
+## My contribution
+
+I developed the loyalty planning workstream for the team's repeat-guest
+objective. My work included the program proposal, reward structure drafts,
+and a launch-channel plan that connected enrollment with follow-up
+communications and retention measurement.
+
+- Planned the guest journey from discovering the program to enrolling
+  during an in-restaurant visit and returning to redeem a reward.
+- Developed customer-facing explanations of how to join, earn, and redeem,
+  including a rewards-page concept and calls to action.
+- Planned coordinated rollout touchpoints across table materials, in-store
+  tablets, the website, social posts, and email.
+- Designed a measurement framework for enrollment, second visits,
+  redemption, and reward costs. The evaluation plan uses consistent
+  follow-up windows and considers customer differences when comparing
+  outcomes.
+- Incorporated separate email and SMS marketing preferences into the
+  enrollment planning.
+
+## Public project summary
+
+This summary describes my role and planning methods at a high level.
+Client data, internal documents, commercial terms, and performance results
+are withheld under the project's confidentiality agreement. The work
+presented here covers planning deliverables and a proposed evaluation.
+
+## Guest journey
+
+1. **Discover.** Explain the loyalty program through in-store and social
+   rollout materials, with a clear reason to join.
+2. **Enroll.** Make the signup step easy to find during a visit and explain
+   how guests can earn and use rewards.
+3. **Return.** Plan follow-up email or SMS messages around useful guest
+   moments, such as a first reward or a lapse since the last visit.
+
+## Measurement plan
+
+| Decision | Measure |
+|---|---|
+| Can guests find and join the program? | New enrollments by week and by channel where attribution is available |
+| Do members use their rewards? | Share of a signup cohort that redeems within a consistent follow-up window |
+| Do guests come back? | 30-day repeat-visit rate among members with a full 30-day observation window |
+| How much does the incentive cost? | Reward cost per redemption, interpreted alongside repeat visits |
+
+The case study covers launch planning and the proposed evaluation. Program
+performance will require observed enrollment, redemption, and transaction
+data after rollout.

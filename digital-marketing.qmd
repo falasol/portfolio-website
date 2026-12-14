@@ -1,0 +1,34 @@
+---
+title: "Digital Marketing"
+description: "CRM and campaign planning work, including a restaurant loyalty rollout and digital measurement QA."
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+---
+
+I’m interested in the customer journey from a first visit to repeat
+engagement. My digital marketing work brings together campaign planning,
+CRM, and measurement.
+
+## Avenue Shabu loyalty strategy
+
+The project asks how a restaurant can encourage profitable repeat visits.
+I developed the loyalty proposal, reward structure drafts, guest journey,
+and launch-channel plan for the team's repeat-guest objective. This public
+summary presents my planning methods at a high level under the project's
+confidentiality agreement.
+
+The rollout plan connects in-store enrollment with follow-up messaging, then
+uses Toast loyalty and transaction data to evaluate how guests respond.
+
+[Explore the campaign and measurement plan](projects/avenue-shabu.qmd)
+
+## Digital analytics and tag QA
+
+A campaign measurement plan starts with a visitor action, a trigger, and a
+decision the event will support. My QA checklist is to verify the trigger,
+inspect its event parameters, check for duplicate firing, and confirm the
+expected event in GA4 before relying on it in a report.
+
+[See the measurement project](projects/digital-analytics.html)

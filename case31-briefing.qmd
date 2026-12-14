@@ -1,0 +1,110 @@
+---
+title: "What Credit Union Members Say About Service"
+subtitle: "Case 31 member survey briefing"
+author: "Frank Renn"
+description: "A short RevealJS briefing on member service ratings, survey limitations, and a recommended follow-up."
+format:
+  revealjs:
+    theme: [simple, case31-slides.scss]
+    slide-number: true
+    transition: fade
+    width: 1280
+    height: 720
+    embed-resources: true
+execute:
+  echo: false
+  message: false
+---
+
+```{r}
+#| include: false
+
+library(haven)
+library(ggplot2)
+
+survey <- read_sav("Case 31 Data_efcu_1.sav")
+rating <- as.numeric(survey$q37)
+valid_rating <- rating[rating %in% 1:5]
+rating_counts <- tabulate(valid_rating, nbins = 5)
+positive_share <- sum(rating_counts[1:2]) / length(valid_rating)
+
+ratings <- data.frame(
+  response = factor(
+    c("Excellent", "Good", "Average", "Poor", "Very poor"),
+    levels = c("Very poor", "Poor", "Average", "Good", "Excellent")
+  ),
+  count = rating_counts,
+  favorable = c(TRUE, TRUE, FALSE, FALSE, FALSE)
+)
+```
+
+## Where should the next service review focus?
+
+**Decision for the member service team.** Identify a service strength to keep
+and an area that merits more specific member feedback.
+
+- `r nrow(survey)` records from the Case 31 survey
+- Four employee service dimensions on a five-point scale
+- `r length(valid_rating)` valid responses to the overall rating question
+
+::: {.notes}
+The data provide a descriptive view of this sample. No opinion and missing
+responses are excluded from the overall rating denominator.
+:::
+
+## Most valid respondents gave a favorable rating
+
+:::: {.columns}
+::: {.column width="36%"}
+::: {.result-number}
+`r sprintf("%.1f%%", 100 * positive_share)`
+:::
+
+Excellent or Good among valid overall ratings.
+:::
+
+::: {.column width="64%"}
+```{r}
+#| fig-alt: "Horizontal bar chart of overall ratings. Excellent and Good are highlighted in teal."
+#| fig-width: 7
+#| fig-height: 3.9
+#| out-width: 100%
+
+ggplot(ratings, aes(x = count, y = response, fill = favorable)) +
+  geom_col(width = 0.66, show.legend = FALSE) +
+  geom_text(aes(label = count), hjust = -0.35, color = "#102a43", size = 4.4) +
+  scale_fill_manual(values = c("TRUE" = "#0f766e", "FALSE" = "#829ab1")) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.18))) +
+  labs(x = "Valid responses", y = NULL) +
+  theme_minimal(base_size = 14) +
+  theme(
+    panel.grid.minor = element_blank(),
+    panel.grid.major.y = element_blank(),
+    plot.background = element_rect(fill = "#fffdf8", color = NA)
+  )
+```
+:::
+::::
+
+## Put courtesy and availability on the agenda
+
+- **Keep** the behaviors members associate with courteous service. Courtesy
+  had the highest average score among the four employee service items.
+- **Investigate** availability, which tied with professionalism for the
+  lowest mean. Ask members when or where it is hardest to reach staff.
+- **Measure again** with the same survey items once a change has had time
+  to take effect.
+
+::: {.notes}
+This is an action to investigate, informed by a descriptive survey. Pair
+the next service decision with more representative member feedback.
+:::
+
+## Review the analysis
+
+The report includes the item-level means, response counts, rating
+definitions, and R code.
+
+[Read the analysis and codebook](case31-report.qmd) ·
+[Explore the dashboard](dashboard.html) ·
+[Return to Marketing Analytics](marketing-analytics.qmd)

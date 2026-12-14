@@ -1,0 +1,345 @@
+[
+  {
+    "objectID": "projects/digital-analytics.html",
+    "href": "projects/digital-analytics.html",
+    "title": "Digital Analytics and Tag QA",
+    "section": "",
+    "text": "Digital Analytics and Tag QA\nThis project focuses on translating measurement requirements into reliable events, tags, parameters, and conversion checks."
+  },
+  {
+    "objectID": "projects/avenue-shabu.html",
+    "href": "projects/avenue-shabu.html",
+    "title": "Avenue Shabu: Growth in Repeat Guests",
+    "section": "",
+    "text": "How can Avenue Shabu encourage guests to return while managing the cost of rewards and campaigns? This MSDM culminating experience project connects loyalty enrollment and customer communications with a plan to measure repeat visits using Toast data."
+  },
+  {
+    "objectID": "projects/avenue-shabu.html#business-question",
+    "href": "projects/avenue-shabu.html#business-question",
+    "title": "Avenue Shabu: Growth in Repeat Guests",
+    "section": "",
+    "text": "How can Avenue Shabu encourage guests to return while managing the cost of rewards and campaigns? This MSDM culminating experience project connects loyalty enrollment and customer communications with a plan to measure repeat visits using Toast data."
+  },
+  {
+    "objectID": "projects/avenue-shabu.html#my-contribution",
+    "href": "projects/avenue-shabu.html#my-contribution",
+    "title": "Avenue Shabu: Growth in Repeat Guests",
+    "section": "My contribution",
+    "text": "My contribution\nI developed the loyalty planning workstream for the team’s repeat-guest objective. My work included the program proposal, reward structure drafts, and a launch-channel plan that connected enrollment with follow-up communications and retention measurement.\n\nPlanned the guest journey from discovering the program to enrolling during an in-restaurant visit and returning to redeem a reward.\nDeveloped customer-facing explanations of how to join, earn, and redeem, including a rewards-page concept and calls to action.\nPlanned coordinated rollout touchpoints across table materials, in-store tablets, the website, social posts, and email.\nDesigned a measurement framework for enrollment, second visits, redemption, and reward costs. The evaluation plan uses consistent follow-up windows and considers customer differences when comparing outcomes.\nIncorporated separate email and SMS marketing preferences into the enrollment planning."
+  },
+  {
+    "objectID": "projects/avenue-shabu.html#public-project-summary",
+    "href": "projects/avenue-shabu.html#public-project-summary",
+    "title": "Avenue Shabu: Growth in Repeat Guests",
+    "section": "Public project summary",
+    "text": "Public project summary\nThis summary describes my role and planning methods at a high level. Client data, internal documents, commercial terms, and performance results are withheld under the project’s confidentiality agreement. The work presented here covers planning deliverables and a proposed evaluation."
+  },
+  {
+    "objectID": "projects/avenue-shabu.html#guest-journey",
+    "href": "projects/avenue-shabu.html#guest-journey",
+    "title": "Avenue Shabu: Growth in Repeat Guests",
+    "section": "Guest journey",
+    "text": "Guest journey\n\nDiscover. Explain the loyalty program through in-store and social rollout materials, with a clear reason to join.\nEnroll. Make the signup step easy to find during a visit and explain how guests can earn and use rewards.\nReturn. Plan follow-up email or SMS messages around useful guest moments, such as a first reward or a lapse since the last visit."
+  },
+  {
+    "objectID": "projects/avenue-shabu.html#measurement-plan",
+    "href": "projects/avenue-shabu.html#measurement-plan",
+    "title": "Avenue Shabu: Growth in Repeat Guests",
+    "section": "Measurement plan",
+    "text": "Measurement plan\n\n\n\n\n\n\n\nDecision\nMeasure\n\n\n\n\nCan guests find and join the program?\nNew enrollments by week and by channel where attribution is available\n\n\nDo members use their rewards?\nShare of a signup cohort that redeems within a consistent follow-up window\n\n\nDo guests come back?\n30-day repeat-visit rate among members with a full 30-day observation window\n\n\nHow much does the incentive cost?\nReward cost per redemption, interpreted alongside repeat visits\n\n\n\nThe case study covers launch planning and the proposed evaluation. Program performance will require observed enrollment, redemption, and transaction data after rollout."
+  },
+  {
+    "objectID": "listings.html",
+    "href": "listings.html",
+    "title": "Listings in Quarto",
+    "section": "",
+    "text": "A Quarto Listing creates an index of related pages. It is useful for a portfolio because each project can be stored in its own file while Quarto automatically organizes the collection.\n\n\nListings help visitors:\n\nScan several projects quickly\nFilter projects by category\nRead a short description before opening a page\nFind the most recent work first\n\n\n\n\nThe listing on this page is created with the following YAML:\nlisting:\n  contents: projects\n  type: grid\n  fields: [title, description, date, categories]\n  sort: \"date desc\"\n  filter-ui: [categories]\nThe contents option tells Quarto to read pages from the projects/ folder. The other options control the layout, displayed metadata, sorting, and filtering.\n\n\n\nEach project page can contain front matter like this:\n---\ntitle: \"Avenue Shabu: Growth in Repeat Guests\"\ndescription: \"A CRM and customer analytics project about profitable repeat visits.\"\ndate: 2026-10-23\ncategories: [CRM, retention, customer analytics]\n---\nAdding another project only requires adding another QMD file to the projects/ folder."
+  },
+  {
+    "objectID": "listings.html#why-use-a-listing",
+    "href": "listings.html#why-use-a-listing",
+    "title": "Listings in Quarto",
+    "section": "",
+    "text": "Listings help visitors:\n\nScan several projects quickly\nFilter projects by category\nRead a short description before opening a page\nFind the most recent work first"
+  },
+  {
+    "objectID": "listings.html#listing-configuration",
+    "href": "listings.html#listing-configuration",
+    "title": "Listings in Quarto",
+    "section": "",
+    "text": "The listing on this page is created with the following YAML:\nlisting:\n  contents: projects\n  type: grid\n  fields: [title, description, date, categories]\n  sort: \"date desc\"\n  filter-ui: [categories]\nThe contents option tells Quarto to read pages from the projects/ folder. The other options control the layout, displayed metadata, sorting, and filtering."
+  },
+  {
+    "objectID": "listings.html#project-metadata",
+    "href": "listings.html#project-metadata",
+    "title": "Listings in Quarto",
+    "section": "",
+    "text": "Each project page can contain front matter like this:\n---\ntitle: \"Avenue Shabu: Growth in Repeat Guests\"\ndescription: \"A CRM and customer analytics project about profitable repeat visits.\"\ndate: 2026-10-23\ncategories: [CRM, retention, customer analytics]\n---\nAdding another project only requires adding another QMD file to the projects/ folder."
+  },
+  {
+    "objectID": "website-traffic.html",
+    "href": "website-traffic.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Portfolio analytics connects audience acquisition and on-site engagement to decisions about content and navigation. This framework uses Google Analytics 4 (GA4) metrics to examine how visitors discover the site, which projects attract attention, and how audiences engage with the portfolio."
+  },
+  {
+    "objectID": "website-traffic.html#measurement-framework",
+    "href": "website-traffic.html#measurement-framework",
+    "title": "Website Traffic Analytics",
+    "section": "Measurement framework",
+    "text": "Measurement framework\n\n\n\n\n\n\n\n\nQuestion\nGA4 report\nMeasure\n\n\n\n\nWhere do visits originate?\nTraffic acquisition\nSessions by session source / medium or default channel group\n\n\nWhich content attracts attention?\nPages and screens\nViews by page path, including project and résumé pages\n\n\nHow engaged are visits?\nTraffic acquisition\nEngaged sessions and engagement rate"
+  },
+  {
+    "objectID": "website-traffic.html#decisions",
+    "href": "website-traffic.html#decisions",
+    "title": "Website Traffic Analytics",
+    "section": "Decisions",
+    "text": "Decisions\nCompare acquisition channels within the same date range. Review traffic to featured projects and the résumé page to decide whether the homepage needs clearer links. Consider total session volume and collection dates when interpreting channel and page differences."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "I’m pursuing a Master of Science in Digital Marketing and exploring roles in CRM, lifecycle marketing, and marketing analytics. My portfolio projects include restaurant loyalty planning, digital measurement, and reproducible customer research.\nDownload résumé (PDF)"
+  },
+  {
+    "objectID": "resume.html#résumé-preview",
+    "href": "resume.html#résumé-preview",
+    "title": "Resume",
+    "section": "Résumé preview",
+    "text": "Résumé preview\n\n\nYour browser can’t display the PDF preview. View or download the résumé (PDF)."
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "I’m interested in the customer journey from a first visit to repeat engagement. My digital marketing work brings together campaign planning, CRM, and measurement."
+  },
+  {
+    "objectID": "digital-marketing.html#avenue-shabu-loyalty-strategy",
+    "href": "digital-marketing.html#avenue-shabu-loyalty-strategy",
+    "title": "Digital Marketing",
+    "section": "Avenue Shabu loyalty strategy",
+    "text": "Avenue Shabu loyalty strategy\nThe project asks how a restaurant can encourage profitable repeat visits. I developed the loyalty proposal, reward structure drafts, guest journey, and launch-channel plan for the team’s repeat-guest objective. This public summary presents my planning methods at a high level under the project’s confidentiality agreement.\nThe rollout plan connects in-store enrollment with follow-up messaging, then uses Toast loyalty and transaction data to evaluate how guests respond.\nExplore the campaign and measurement plan"
+  },
+  {
+    "objectID": "digital-marketing.html#digital-analytics-and-tag-qa",
+    "href": "digital-marketing.html#digital-analytics-and-tag-qa",
+    "title": "Digital Marketing",
+    "section": "Digital analytics and tag QA",
+    "text": "Digital analytics and tag QA\nA campaign measurement plan starts with a visitor action, a trigger, and a decision the event will support. My QA checklist is to verify the trigger, inspect its event parameters, check for duplicate firing, and confirm the expected event in GA4 before relying on it in a report.\nSee the measurement project"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Frank Renn",
+    "section": "",
+    "text": "I’m a Master of Science in Digital Marketing student interested in helping teams grow customer relationships. My work connects campaign planning, customer behavior, and measurement to decisions about acquisition and retention.\nView my résumé"
+  },
+  {
+    "objectID": "index.html#turning-customer-data-into-better-decisions",
+    "href": "index.html#turning-customer-data-into-better-decisions",
+    "title": "Frank Renn",
+    "section": "",
+    "text": "I’m a Master of Science in Digital Marketing student interested in helping teams grow customer relationships. My work connects campaign planning, customer behavior, and measurement to decisions about acquisition and retention.\nView my résumé"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Frank Renn",
+    "section": "Featured work",
+    "text": "Featured work\n\n\nAvenue Shabu loyalty strategy\nA restaurant loyalty project that connects guest enrollment, repeat visits, and campaign measurement.\nExplore the loyalty case study\n\n\nCredit union member survey\nA reproducible analysis of 128 survey records with a dashboard and a service briefing for decision-makers.\nRead the report"
+  },
+  {
+    "objectID": "index.html#career-interests",
+    "href": "index.html#career-interests",
+    "title": "Frank Renn",
+    "section": "Career interests",
+    "text": "Career interests\nCRM and lifecycle marketing, marketing operations, and customer analytics. I enjoy turning a business question into measurable events, useful segments, and a practical test."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Frank Renn",
+    "section": "Skills",
+    "text": "Skills\n\n\nMeasurement\nGA4, Google Tag Manager, event design, UTM tracking, implementation QA, and dashboard development.\n\n\nCRM and retention\nToast Guestbook, loyalty planning, lifecycle segmentation, email and SMS measurement, and retention testing.\n\n\nResearch\nCustomer satisfaction research, survey design, R analysis, and communicating recommendations to decision-makers."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Frank Renn",
+    "section": "Education",
+    "text": "Education\n\nMaster of Science in Digital Marketing\nCurrent program · 2026–2027\nMy coursework and projects focus on digital measurement, customer analytics, CRM, marketing strategy, research methods, and communicating findings to decision makers."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "This coursework project uses 128 SPSS survey records to summarize employee service and overall member ratings. I used R to define valid responses, calculate item-level means and rating shares, and turn the results into a dashboard.\nFinding. 84.3% of valid overall ratings were Excellent or Good. The report explains the denominator and identifies a service topic for follow-up.\n\nRead the reproducible HTML report and codebook\nExplore the dashboard\nOpen the RevealJS briefing"
+  },
+  {
+    "objectID": "marketing-analytics.html#case-31-credit-union-member-survey",
+    "href": "marketing-analytics.html#case-31-credit-union-member-survey",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "This coursework project uses 128 SPSS survey records to summarize employee service and overall member ratings. I used R to define valid responses, calculate item-level means and rating shares, and turn the results into a dashboard.\nFinding. 84.3% of valid overall ratings were Excellent or Good. The report explains the denominator and identifies a service topic for follow-up.\n\nRead the reproducible HTML report and codebook\nExplore the dashboard\nOpen the RevealJS briefing"
+  },
+  {
+    "objectID": "marketing-analytics.html#customer-research-and-retention",
+    "href": "marketing-analytics.html#customer-research-and-retention",
+    "title": "Marketing Analytics",
+    "section": "Customer research and retention",
+    "text": "Customer research and retention\nI’m interested in connecting customer feedback with decisions about revisit intention, segmentation, and CRM activation.\nExplore the customer research project"
+  },
+  {
+    "objectID": "case31-briefing.html#where-should-the-next-service-review-focus",
+    "href": "case31-briefing.html#where-should-the-next-service-review-focus",
+    "title": "What Credit Union Members Say About Service",
+    "section": "Where should the next service review focus?",
+    "text": "Where should the next service review focus?\nDecision for the member service team. Identify a service strength to keep and an area that merits more specific member feedback.\n\n128 records from the Case 31 survey\nFour employee service dimensions on a five-point scale\n121 valid responses to the overall rating question\n\n\nThe data provide a descriptive view of this sample. No opinion and missing responses are excluded from the overall rating denominator."
+  },
+  {
+    "objectID": "case31-briefing.html#most-valid-respondents-gave-a-favorable-rating",
+    "href": "case31-briefing.html#most-valid-respondents-gave-a-favorable-rating",
+    "title": "What Credit Union Members Say About Service",
+    "section": "Most valid respondents gave a favorable rating",
+    "text": "Most valid respondents gave a favorable rating\n\n\n\n84.3%\n\nExcellent or Good among valid overall ratings."
+  },
+  {
+    "objectID": "case31-briefing.html#put-courtesy-and-availability-on-the-agenda",
+    "href": "case31-briefing.html#put-courtesy-and-availability-on-the-agenda",
+    "title": "What Credit Union Members Say About Service",
+    "section": "Put courtesy and availability on the agenda",
+    "text": "Put courtesy and availability on the agenda\n\nKeep the behaviors members associate with courteous service. Courtesy had the highest average score among the four employee service items.\nInvestigate availability, which tied with professionalism for the lowest mean. Ask members when or where it is hardest to reach staff.\nMeasure again with the same survey items once a change has had time to take effect.\n\n\nThis is an action to investigate, informed by a descriptive survey. Pair the next service decision with more representative member feedback."
+  },
+  {
+    "objectID": "case31-briefing.html#review-the-analysis",
+    "href": "case31-briefing.html#review-the-analysis",
+    "title": "What Credit Union Members Say About Service",
+    "section": "Review the analysis",
+    "text": "Review the analysis\nThe report includes the item-level means, response counts, rating definitions, and R code.\nRead the analysis and codebook · Explore the dashboard · Return to Marketing Analytics"
+  },
+  {
+    "objectID": "case31-report.html",
+    "href": "case31-report.html",
+    "title": "Case 31 Credit Union Member Survey",
+    "section": "",
+    "text": "Where should a credit union focus its next review of member service? This analysis compares four employee service ratings and summarizes overall member satisfaction to identify a strength to preserve and a topic for follow-up.\n\n\nView R code\nlibrary(haven)\nsuppressWarnings(library(ggplot2))\n\nsurvey &lt;- read_sav(\"Case 31 Data_efcu_1.sav\")\n\nservice_labels &lt;- c(\n  q3 = \"Courteous\",\n  q4 = \"Helpful\",\n  q5 = \"Professional\",\n  q6 = \"Available\"\n)\nrating_labels &lt;- c(\"Excellent\", \"Good\", \"Average\", \"Poor\", \"Very poor\")\n\nservice_scores &lt;- lapply(survey[names(service_labels)], function(item) {\n  scores &lt;- as.numeric(item)\n  scores[scores %in% 1:5]\n})\n\nservice_summary &lt;- data.frame(\n  dimension = unname(service_labels),\n  responses = lengths(service_scores, use.names = FALSE),\n  mean_rating = vapply(service_scores, mean, numeric(1), USE.NAMES = FALSE)\n)\nservice_summary &lt;- service_summary[order(-service_summary$mean_rating), ]\nlowest_mean &lt;- min(service_summary$mean_rating, na.rm = TRUE)\nlowest_items &lt;- service_summary$dimension[which(service_summary$mean_rating == lowest_mean)]\n\noverall &lt;- as.numeric(survey$q37)\nvalid_overall &lt;- overall[overall %in% 1:5]\nrating_counts &lt;- tabulate(valid_overall, nbins = length(rating_labels))\npositive_count &lt;- sum(rating_counts[1:2])\npositive_percent &lt;- 100 * positive_count / length(valid_overall)\n\nrating_summary &lt;- data.frame(\n  rating = rating_labels,\n  responses = rating_counts,\n  percent = sprintf(\"%.1f%%\", 100 * rating_counts / length(valid_overall))\n)"
+  },
+  {
+    "objectID": "case31-report.html#decision",
+    "href": "case31-report.html#decision",
+    "title": "Case 31 Credit Union Member Survey",
+    "section": "",
+    "text": "Where should a credit union focus its next review of member service? This analysis compares four employee service ratings and summarizes overall member satisfaction to identify a strength to preserve and a topic for follow-up.\n\n\nView R code\nlibrary(haven)\nsuppressWarnings(library(ggplot2))\n\nsurvey &lt;- read_sav(\"Case 31 Data_efcu_1.sav\")\n\nservice_labels &lt;- c(\n  q3 = \"Courteous\",\n  q4 = \"Helpful\",\n  q5 = \"Professional\",\n  q6 = \"Available\"\n)\nrating_labels &lt;- c(\"Excellent\", \"Good\", \"Average\", \"Poor\", \"Very poor\")\n\nservice_scores &lt;- lapply(survey[names(service_labels)], function(item) {\n  scores &lt;- as.numeric(item)\n  scores[scores %in% 1:5]\n})\n\nservice_summary &lt;- data.frame(\n  dimension = unname(service_labels),\n  responses = lengths(service_scores, use.names = FALSE),\n  mean_rating = vapply(service_scores, mean, numeric(1), USE.NAMES = FALSE)\n)\nservice_summary &lt;- service_summary[order(-service_summary$mean_rating), ]\nlowest_mean &lt;- min(service_summary$mean_rating, na.rm = TRUE)\nlowest_items &lt;- service_summary$dimension[which(service_summary$mean_rating == lowest_mean)]\n\noverall &lt;- as.numeric(survey$q37)\nvalid_overall &lt;- overall[overall %in% 1:5]\nrating_counts &lt;- tabulate(valid_overall, nbins = length(rating_labels))\npositive_count &lt;- sum(rating_counts[1:2])\npositive_percent &lt;- 100 * positive_count / length(valid_overall)\n\nrating_summary &lt;- data.frame(\n  rating = rating_labels,\n  responses = rating_counts,\n  percent = sprintf(\"%.1f%%\", 100 * rating_counts / length(valid_overall))\n)"
+  },
+  {
+    "objectID": "case31-report.html#findings",
+    "href": "case31-report.html#findings",
+    "title": "Case 31 Credit Union Member Survey",
+    "section": "Findings",
+    "text": "Findings\n128 survey records. Among respondents with a valid overall rating, 102 of 121 (84.3%) rated the credit union Excellent or Good. Courteous had the highest mean service rating. The lowest mean was 4.08 for Professional and Available.\n\nEmployee service\n\n\nView R code\nggplot(\n  service_summary,\n  aes(x = mean_rating, y = reorder(dimension, mean_rating))\n) +\n  geom_point(color = \"#0f766e\", size = 3.7) +\n  geom_text(\n    aes(label = sprintf(\"%.2f\", mean_rating)),\n    nudge_x = 0.12,\n    hjust = 0,\n    color = \"#102a43\",\n    size = 4.1\n  ) +\n  scale_x_continuous(breaks = 1:5, limits = c(1, 5.35)) +\n  labs(x = \"Mean rating (1–5)\", y = NULL) +\n  theme_minimal(base_size = 13) +\n  theme(panel.grid.minor = element_blank(), panel.grid.major.y = element_blank())\n\n\n\n\n\n\n\n\nFigure 1: Mean employee service ratings among valid responses to each item.\n\n\n\n\n\n\n\nView R code\nknitr::kable(\n  service_summary,\n  digits = 2,\n  col.names = c(\"Service dimension\", \"Valid responses\", \"Mean rating\")\n)\n\n\n\n\n\nService dimension\nValid responses\nMean rating\n\n\n\n\nCourteous\n128\n4.35\n\n\nHelpful\n128\n4.31\n\n\nProfessional\n128\n4.08\n\n\nAvailable\n128\n4.08\n\n\n\n\n\n\n\nOverall rating\n\n\nView R code\nknitr::kable(\n  rating_summary,\n  col.names = c(\"Rating\", \"Responses\", \"Share of valid responses\")\n)\n\n\n\n\n\nRating\nResponses\nShare of valid responses\n\n\n\n\nExcellent\n31\n25.6%\n\n\nGood\n71\n58.7%\n\n\nAverage\n16\n13.2%\n\n\nPoor\n2\n1.7%\n\n\nVery poor\n1\n0.8%"
+  },
+  {
+    "objectID": "case31-report.html#recommendation",
+    "href": "case31-report.html#recommendation",
+    "title": "Case 31 Credit Union Member Survey",
+    "section": "Recommendation",
+    "text": "Recommendation\nPreserve the behaviors behind the strongest rating and investigate availability as one of the two lowest-rated items. A short follow-up survey or interviews could identify specific barriers. Repeat the same rating items after making any changes so the next survey gives a comparable measure.\nThe results describe this sample. The survey records alone give limited information about how representative respondents were. Mean ratings summarize ordinal response scales, and differences between items are descriptive."
+  },
+  {
+    "objectID": "case31-report.html#codebook",
+    "href": "case31-report.html#codebook",
+    "title": "Case 31 Credit Union Member Survey",
+    "section": "Codebook",
+    "text": "Codebook\n\n\n\n\n\n\n\n\nSPSS variable\nMeasure\nValid values used\n\n\n\n\nq3\nEmployee courtesy\n1–5, with higher scores more favorable\n\n\nq4\nEmployee helpfulness\n1–5, with higher scores more favorable\n\n\nq5\nEmployee professionalism\n1–5, with higher scores more favorable\n\n\nq6\nEmployee availability\n1–5, with higher scores more favorable\n\n\nq37\nOverall rating\n1 Excellent, 2 Good, 3 Average, 4 Poor, 5 Very poor\n\n\n\nService means use valid responses to each item independently. The overall rating denominator excludes code 6 (No opinion) and missing or out-of-range values. The favorable share is the count of Excellent and Good ratings divided by all valid overall ratings."
+  },
+  {
+    "objectID": "case31-report.html#reproducibility",
+    "href": "case31-report.html#reproducibility",
+    "title": "Case 31 Credit Union Member Survey",
+    "section": "Reproducibility",
+    "text": "Reproducibility\nThe input is Case 31 Data_efcu_1.sav from the Case 31 coursework. The report renders with Quarto and R using the haven, ggplot2, knitr and rmarkdown packages. With the SPSS file in the same directory as the source, run quarto render case31-report.qmd. The HTML displays aggregate results."
+  },
+  {
+    "objectID": "css.html",
+    "href": "css.html",
+    "title": "CSS and SCSS in Quarto",
+    "section": "",
+    "text": "CSS controls the appearance of a website. It can change colors, fonts, spacing, borders, layout, and responsive behavior.\nSCSS is an extension of CSS. It allows the author to use variables and other features that make a stylesheet easier to maintain.\n\n\nEach portfolio page applies styles.scss alongside the Cosmo theme:\nformat:\n  html:\n    theme:\n      - cosmo\n      - styles.scss\nThe stylesheet uses variables for reusable design decisions:\n/*-- scss:defaults --*/\n\n$primary: #0f766e;\n$body-bg: #fffdf8;\n$body-color: #243b53;\n\n\n\nThe following SCSS creates a reusable card style:\n/*-- scss:rules --*/\n\n.simple-card {\n  background: #ffffff;\n  border: 1px solid #d9e2ec;\n  border-radius: 8px;\n  padding: 1rem;\n}\nThe class can then be used in a QMD file:\n::: {.simple-card}\n### A simple card\n\nThis content receives the reusable style.\n:::\n\n\nThis card uses the .simple-card class from styles.scss.\n\n\n\n\n\nIt creates a consistent appearance across pages.\nIt makes headings and sections easier to scan.\nIt helps important links and notes stand out.\nIt allows the layout to work on different screen sizes.\nIt separates content from presentation.\n\n\n\n\nThe comments below are required by newer versions of Quarto when an SCSS file is used as a theme layer:\n/*-- scss:defaults --*/\n/* variables go here */\n\n/*-- scss:rules --*/\n/* style rules go here */"
+  },
+  {
+    "objectID": "css.html#how-this-website-uses-scss",
+    "href": "css.html#how-this-website-uses-scss",
+    "title": "CSS and SCSS in Quarto",
+    "section": "",
+    "text": "Each portfolio page applies styles.scss alongside the Cosmo theme:\nformat:\n  html:\n    theme:\n      - cosmo\n      - styles.scss\nThe stylesheet uses variables for reusable design decisions:\n/*-- scss:defaults --*/\n\n$primary: #0f766e;\n$body-bg: #fffdf8;\n$body-color: #243b53;"
+  },
+  {
+    "objectID": "css.html#styling-a-class",
+    "href": "css.html#styling-a-class",
+    "title": "CSS and SCSS in Quarto",
+    "section": "",
+    "text": "The following SCSS creates a reusable card style:\n/*-- scss:rules --*/\n\n.simple-card {\n  background: #ffffff;\n  border: 1px solid #d9e2ec;\n  border-radius: 8px;\n  padding: 1rem;\n}\nThe class can then be used in a QMD file:\n::: {.simple-card}\n### A simple card\n\nThis content receives the reusable style.\n:::\n\n\nThis card uses the .simple-card class from styles.scss."
+  },
+  {
+    "objectID": "css.html#why-styling-is-useful",
+    "href": "css.html#why-styling-is-useful",
+    "title": "CSS and SCSS in Quarto",
+    "section": "",
+    "text": "It creates a consistent appearance across pages.\nIt makes headings and sections easier to scan.\nIt helps important links and notes stand out.\nIt allows the layout to work on different screen sizes.\nIt separates content from presentation."
+  },
+  {
+    "objectID": "css.html#scss-layer-boundaries",
+    "href": "css.html#scss-layer-boundaries",
+    "title": "CSS and SCSS in Quarto",
+    "section": "",
+    "text": "The comments below are required by newer versions of Quarto when an SCSS file is used as a theme layer:\n/*-- scss:defaults --*/\n/* variables go here */\n\n/*-- scss:rules --*/\n/* style rules go here */"
+  },
+  {
+    "objectID": "plan.html",
+    "href": "plan.html",
+    "title": "Portfolio Website Project Proposal",
+    "section": "",
+    "text": "The Home page will include:\n\nA brief professional introduction\nMarketing and analytics skills\nFeatured projects\nLinks to the project pages\nContact information\nLinks to GitHub, LinkedIn, and my resume"
+  },
+  {
+    "objectID": "plan.html#avenue-shabu-digital-marketing-and-crm-strategy",
+    "href": "plan.html#avenue-shabu-digital-marketing-and-crm-strategy",
+    "title": "Portfolio Website Project Proposal",
+    "section": "2.1 Avenue Shabu Digital Marketing and CRM Strategy",
+    "text": "2.1 Avenue Shabu Digital Marketing and CRM Strategy\n\nManagerial problem: Avenue Shabu needs to connect its digital marketing and CRM activities to customer visits, repeat visits, and revenue.\nTarget audience: Avenue Shabu’s owner and marketing team.\nObjective: Develop a digital marketing, CRM, and loyalty strategy that supports profitable repeat visits.\nMethods and impact: Conduct a channel audit, customer-lifecycle planning, and campaign measurement analysis to improve marketing decisions and support the loyalty program launch."
+  },
+  {
+    "objectID": "plan.html#wellness-ranch-therapy-digital-marketing-project",
+    "href": "plan.html#wellness-ranch-therapy-digital-marketing-project",
+    "title": "Portfolio Website Project Proposal",
+    "section": "2.2 Wellness Ranch Therapy Digital Marketing Project",
+    "text": "2.2 Wellness Ranch Therapy Digital Marketing Project\n\nData and sources: Wellness Ranch project materials, website and marketing information, and available enrollment or retention data.\nManagerial problem: Wellness Ranch needs to improve awareness, customer engagement, and enrollment or retention.\nTarget audience: Wellness Ranch leadership and marketing decision makers.\nObjective: Identify marketing opportunities that can improve customer acquisition and engagement.\nMethods and impact: Analyze target audiences, digital channels, and customer behavior to recommend practical marketing improvements."
+  },
+  {
+    "objectID": "plan.html#avenue-shabu-loyalty-program-results-and-ga4-analysis",
+    "href": "plan.html#avenue-shabu-loyalty-program-results-and-ga4-analysis",
+    "title": "Portfolio Website Project Proposal",
+    "section": "3.1 Avenue Shabu Loyalty Program Results and GA4 Analysis",
+    "text": "3.1 Avenue Shabu Loyalty Program Results and GA4 Analysis\n\nData and sources: Toast customer and transaction data, loyalty enrollment and redemption data, email/SMS campaign data, and GA4 website data.\nManagerial problem: Avenue Shabu needs to determine whether the loyalty program and digital channels are increasing customer engagement and repeat visits.\nTarget audience: Avenue Shabu’s owner, marketing manager, and operations team.\nResearch questions: Which customer segments return more frequently? Does loyalty enrollment relate to repeat visits? Which website channels and actions support marketing goals?\nMethods and impact: Use customer segmentation, retention analysis, loyalty results, GA4 traffic and conversion analysis, and campaign comparisons to evaluate program performance and recommend improvements."
+  },
+  {
+    "objectID": "plan.html#walmart-sales-prediction-project",
+    "href": "plan.html#walmart-sales-prediction-project",
+    "title": "Portfolio Website Project Proposal",
+    "section": "3.2 Walmart Sales Prediction Project",
+    "text": "3.2 Walmart Sales Prediction Project\n\nData and sources: Historical Walmart sales data and related time-based or economic variables.\nManagerial problem: Walmart needs accurate sales predictions to support inventory, staffing, and operational planning.\nTarget audience: Retail managers, sales planners, and operations teams.\nObjective: Predict future sales and identify factors associated with changes in demand.\nMethods and impact: Use exploratory analysis, regression, time-series forecasting, and forecast accuracy measures to support better business planning."
+  },
+  {
+    "objectID": "projects/customer-research.html",
+    "href": "projects/customer-research.html",
+    "title": "Customer Research and Retention",
+    "section": "",
+    "text": "Customer Research and Retention\nThis project focuses on survey design, construct mapping, customer segmentation variables, and connecting customer feedback with retention decisions."
+  }
+]

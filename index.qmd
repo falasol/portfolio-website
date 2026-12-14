@@ -1,0 +1,86 @@
+---
+title: "Frank Renn"
+subtitle: "CRM, lifecycle marketing, and customer analytics"
+description: "Frank Renn's portfolio of CRM, loyalty, marketing measurement, and customer research projects."
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+---
+
+:::: {.hero .portfolio-hero}
+::: {.portfolio-intro}
+## Turning customer data into better decisions
+
+I’m a Master of Science in Digital Marketing student interested in helping
+teams grow customer relationships. My work connects campaign planning,
+customer behavior, and measurement to decisions about acquisition and
+retention.
+
+[View my résumé](resume.qmd){.btn .btn-primary}
+:::
+
+<img src="photo.jpeg" class="profile-photo" width="220" alt="Frank Renn profile photo">
+::::
+
+## Featured work
+
+:::: {.case-grid}
+::: {.simple-card}
+### Avenue Shabu loyalty strategy
+
+A restaurant loyalty project that connects guest enrollment, repeat visits,
+and campaign measurement.
+
+[Explore the loyalty case study](projects/avenue-shabu.qmd)
+:::
+
+::: {.simple-card}
+### Credit union member survey
+
+A reproducible analysis of 128 survey records with a dashboard and a service
+briefing for decision-makers.
+
+[Read the report](case31-report.qmd)
+:::
+::::
+
+## Career interests
+
+CRM and lifecycle marketing, marketing operations, and customer analytics.
+I enjoy turning a business question into measurable events, useful
+segments, and a practical test.
+
+## Skills
+
+:::: {.skill-grid}
+::: {.simple-card}
+### Measurement
+
+GA4, Google Tag Manager, event design, UTM tracking, implementation QA,
+and dashboard development.
+:::
+
+::: {.simple-card}
+### CRM and retention
+
+Toast Guestbook, loyalty planning, lifecycle segmentation, email and SMS
+measurement, and retention testing.
+:::
+
+::: {.simple-card}
+### Research
+
+Customer satisfaction research, survey design, R analysis, and
+communicating recommendations to decision-makers.
+:::
+::::
+
+## Education
+
+### Master of Science in Digital Marketing
+
+**Current program · 2026–2027**
+
+My coursework and projects focus on digital measurement, customer analytics, CRM, marketing strategy, research methods, and communicating findings to decision makers.

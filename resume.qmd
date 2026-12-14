@@ -1,0 +1,24 @@
+---
+title: "Resume"
+description: "Preview or download Frank Renn’s résumé and review his areas of focus in CRM, lifecycle marketing, and customer analytics."
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+---
+
+I’m pursuing a Master of Science in Digital Marketing and exploring roles
+in CRM, lifecycle marketing, and marketing analytics. My portfolio projects
+include restaurant loyalty planning, digital measurement, and reproducible
+customer research.
+
+[Download résumé (PDF)](<Frank Renn_Resume.pdf>){.btn .btn-primary}
+
+## Résumé preview
+
+<object data="Frank%20Renn_Resume.pdf#view=FitH"
+        type="application/pdf"
+        aria-label="Preview of Frank Renn’s résumé"
+        style="width: 100%; height: 800px; border: 1px solid #d9e2ec; border-radius: 0.5rem;">
+  <p>Your browser can’t display the PDF preview. <a href="Frank%20Renn_Resume.pdf">View or download the résumé (PDF)</a>.</p>
+</object>

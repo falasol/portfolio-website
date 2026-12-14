@@ -1,0 +1,30 @@
+---
+title: "Marketing Analytics"
+description: "Customer research, reproducible R analysis, and a decision-oriented dashboard for the Case 31 member survey."
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+---
+
+## Case 31 credit union member survey
+
+This coursework project uses 128 SPSS survey records to summarize
+employee service and overall member ratings. I used R to define valid
+responses, calculate item-level means and rating shares, and turn the
+results into a dashboard.
+
+**Finding.** 84.3% of valid overall ratings were Excellent or Good.
+The report explains the denominator and identifies a service topic for
+follow-up.
+
+- [Read the reproducible HTML report and codebook](case31-report.qmd)
+- [Explore the dashboard](dashboard.html)
+- [Open the RevealJS briefing](case31-briefing.qmd)
+
+## Customer research and retention
+
+I’m interested in connecting customer feedback with decisions about
+revisit intention, segmentation, and CRM activation.
+
+[Explore the customer research project](projects/customer-research.html)

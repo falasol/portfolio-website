@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+
+$body-bg: #fffdf8;
+$body-color: #243b53;
+$link-color: #0f766e;
+$font-family-sans-serif: system-ui, sans-serif;
+$presentation-heading-font: system-ui, sans-serif;
+$presentation-heading-color: #102a43;
+$presentation-font-size-root: 35px;
+
+/*-- scss:rules --*/
+
+.reveal .slide h2 {
+  border-bottom: 3px solid $link-color;
+  padding-bottom: 0.25em;
+}
+
+.reveal .slide .result-number {
+  color: $link-color;
+  font-size: 2.55em;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.reveal .slide li + li {
+  margin-top: 0.45em;
+}
