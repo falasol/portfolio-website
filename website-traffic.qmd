@@ -12,6 +12,32 @@ decisions about content and navigation. This framework uses Google Analytics 4
 (GA4) metrics to examine how visitors discover the site, which projects attract
 attention, and how audiences engage with the portfolio.
 
+## Live measurement
+
+This website uses Google Analytics 4 to collect visitor activity under
+measurement ID `G-PQNWM7YRW2`. The data is used to monitor the performance of
+the portfolio over time, including how people arrive, what they view, and
+whether they engage with more than one page.
+
+### Performance scorecard
+
+| Performance area | What it tells us | Useful signal |
+|---|---|---|
+| Reach | Whether the portfolio is being discovered | Users, sessions, and new users |
+| Acquisition | Which channels bring relevant visitors | Session source / medium and channel group |
+| Content | Which work earns attention | Views and landing pages by page path |
+| Engagement | Whether visitors find a reason to continue | Engaged sessions, engagement rate, and average engagement time |
+| Outcomes | Whether visitors take a useful next step | Résumé downloads and outbound link clicks |
+
+The scorecard is updated as visitors use the site. Results should be read over
+a consistent date range because a small portfolio can produce large percentage
+changes from only a few visits.
+
+> **Public reporting note:** Google Analytics data is private by default, so
+> this page explains the live measurement system rather than exposing individual
+> visitor data. A public Looker Studio report can be embedded here later if a
+> shareable dashboard is created.
+
 ## Measurement framework
 
 | Question | GA4 report | Measure |

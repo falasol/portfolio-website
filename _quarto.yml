@@ -21,6 +21,7 @@ website:
   title: "Frank Renn"
   description: "Portfolio of Frank Renn, focused on CRM, lifecycle marketing, and customer analytics."
   site-url: https://falasol.github.io/M10/docs/
+  google-analytics: "G-PQNWM7YRW2"
   open-graph: true
   navbar:
     left:
