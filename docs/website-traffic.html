@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A Google Analytics 4 framework for understanding portfolio traffic, acquisition channels, and engagement.">
+<meta name="description" content="Visit trends, traffic sources, and page views for this portfolio in Google Analytics 4.">
 
 <title>Website Traffic Analytics – Frank Renn</title>
 <style>
@@ -33,13 +33,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PQNWM7YRW2"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-PQNWM7YRW2', { 'anonymize_ip': true });
-</script>
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -78,14 +71,23 @@ gtag('config', 'G-PQNWM7YRW2', { 'anonymize_ip': true });
     "search-label": "Search"
   }
 }</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-PQNWM7YRW2"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-PQNWM7YRW2', { 'anonymize_ip': true});
+</script>
 
 
 <meta property="og:title" content="Website Traffic Analytics – Frank Renn">
-<meta property="og:description" content="A Google Analytics 4 framework for understanding portfolio traffic, acquisition channels, and engagement.">
+<meta property="og:description" content="Visit trends, traffic sources, and page views for this portfolio in Google Analytics 4.">
 <meta property="og:site_name" content="Frank Renn">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -134,12 +136,12 @@ gtag('config', 'G-PQNWM7YRW2', { 'anonymize_ip': true });
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -148,12 +150,12 @@ gtag('config', 'G-PQNWM7YRW2', { 'anonymize_ip': true });
 
 <div>
   <div class="description">
-    A Google Analytics 4 framework for understanding portfolio traffic, acquisition channels, and engagement.
+    Visit trends, traffic sources, and page views for this portfolio in Google Analytics 4.
   </div>
 </div>
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -165,94 +167,74 @@ gtag('config', 'G-PQNWM7YRW2', { 'anonymize_ip': true });
 </header>
 
 
-<p>Portfolio analytics connects audience acquisition and on-site engagement to decisions about content and navigation. This framework uses Google Analytics 4 (GA4) metrics to examine how visitors discover the site, which projects attract attention, and how audiences engage with the portfolio.</p>
-<section id="live-measurement" class="level2">
-<h2 class="anchored" data-anchor-id="live-measurement">Live measurement</h2>
-<p>This website uses Google Analytics 4 to collect visitor activity under measurement ID <code>G-PQNWM7YRW2</code>. The data is used to monitor the performance of the portfolio over time, including how people arrive, what they view, and whether they engage with more than one page.</p>
-<section id="performance-scorecard" class="level3">
-<h3 class="anchored" data-anchor-id="performance-scorecard">Performance scorecard</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Performance area</th>
-<th>What it tells us</th>
-<th>Useful signal</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Reach</td>
-<td>Whether the portfolio is being discovered</td>
-<td>Users, sessions, and new users</td>
-</tr>
-<tr class="even">
-<td>Acquisition</td>
-<td>Which channels bring relevant visitors</td>
-<td>Session source / medium and channel group</td>
-</tr>
-<tr class="odd">
-<td>Content</td>
-<td>Which work earns attention</td>
-<td>Views and landing pages by page path</td>
-</tr>
-<tr class="even">
-<td>Engagement</td>
-<td>Whether visitors find a reason to continue</td>
-<td>Engaged sessions, engagement rate, and average engagement time</td>
-</tr>
-<tr class="odd">
-<td>Outcomes</td>
-<td>Whether visitors take a useful next step</td>
-<td>Résumé downloads and outbound link clicks</td>
-</tr>
-</tbody>
-</table>
-<p>The scorecard is updated as visitors use the site. Results should be read over a consistent date range because a small portfolio can produce large percentage changes from only a few visits.</p>
-<blockquote class="blockquote">
-<p><strong>Public reporting note:</strong> Google Analytics data is private by default, so this page explains the live measurement system rather than exposing individual visitor data. A public Looker Studio report can be embedded here later if a shareable dashboard is created.</p>
-</blockquote>
+<p>Explore how visitors find this portfolio and which pages they view. Use the report’s date range to compare activity across periods.</p>
+<!-- Paste the Looker Studio Embed URL into data-embed-url. -->
+<section id="portfolio-traffic-report" aria-label="GA4 portfolio traffic report" data-embed-url="https://datastudio.google.com/embed/reporting/dc4ca5c7-df0d-496c-87cf-0b113de7161f/page/kIV1C">
+  <p class="traffic-report-message" role="status">The portfolio traffic report is being prepared.</p>
+  <iframe title="Portfolio traffic and engagement report" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="" hidden="">
+  </iframe>
+  <p class="traffic-report-link" hidden="">
+    <a target="_blank" rel="noopener noreferrer">Open the report in a new tab</a>
+  </p>
 </section>
-</section>
-<section id="measurement-framework" class="level2">
-<h2 class="anchored" data-anchor-id="measurement-framework">Measurement framework</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Question</th>
-<th>GA4 report</th>
-<th>Measure</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Where do visits originate?</td>
-<td>Traffic acquisition</td>
-<td>Sessions by session source / medium or default channel group</td>
-</tr>
-<tr class="even">
-<td>Which content attracts attention?</td>
-<td>Pages and screens</td>
-<td>Views by page path, including project and résumé pages</td>
-</tr>
-<tr class="odd">
-<td>How engaged are visits?</td>
-<td>Traffic acquisition</td>
-<td>Engaged sessions and engagement rate</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="decisions" class="level2">
-<h2 class="anchored" data-anchor-id="decisions">Decisions</h2>
-<p>Compare acquisition channels within the same date range. Review traffic to featured projects and the résumé page to decide whether the homepage needs clearer links. Consider total session volume and collection dates when interpreting channel and page differences.</p>
+
+<style>
+#portfolio-traffic-report {
+  margin-block: 1.25rem .6rem;
+}
+
+#portfolio-traffic-report iframe:not([hidden]) {
+  display: block;
+  width: 100%;
+  height: clamp(30rem, 70vw, 50rem);
+  border: 1px solid #d9e2ec;
+  border-radius: .65rem;
+  background: #fff;
+}
+
+#portfolio-traffic-report .traffic-report-message {
+  padding: 1.2rem;
+  border: 1px solid #d9e2ec;
+  border-radius: .65rem;
+  background: #e9f5f3;
+}
+
+#portfolio-traffic-report .traffic-report-link {
+  margin-block: .5rem 0;
+  text-align: right;
+}
+</style>
+
+<script>
+(() => {
+  const report = document.getElementById("portfolio-traffic-report");
+  const embedUrl = report.dataset.embedUrl.trim();
+  if (!embedUrl) return;
+
+  const message = report.querySelector(".traffic-report-message");
+  try {
+    const url = new URL(embedUrl);
+    const hosts = ["lookerstudio.google.com", "datastudio.google.com"];
+    if (url.protocol !== "https:" || !hosts.includes(url.hostname) ||
+        !url.pathname.startsWith("/embed/reporting/")) {
+      throw new Error("Expected a Looker Studio report embed URL");
+    }
+
+    const frame = report.querySelector("iframe");
+    const link = report.querySelector(".traffic-report-link");
+    frame.src = url.href;
+    link.querySelector("a").href = url.href;
+    message.hidden = true;
+    frame.hidden = false;
+    link.hidden = false;
+  } catch {
+    message.textContent = "The portfolio traffic report is currently unavailable.";
+  }
+})();
+</script>
+<p>Data comes from the Google Analytics 4 property for this portfolio. Figures reflect the reporting period shown and the GA4 connector’s refresh schedule.</p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

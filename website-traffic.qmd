@@ -1,54 +1,88 @@
 ---
 title: "Website Traffic Analytics"
-description: "A Google Analytics 4 framework for understanding portfolio traffic, acquisition channels, and engagement."
+description: "Visit trends, traffic sources, and page views for this portfolio in Google Analytics 4."
 format:
   html:
     theme: [cosmo, styles.scss]
     toc: false
+    page-layout: full
 ---
 
-Portfolio analytics connects audience acquisition and on-site engagement to
-decisions about content and navigation. This framework uses Google Analytics 4
-(GA4) metrics to examine how visitors discover the site, which projects attract
-attention, and how audiences engage with the portfolio.
+Explore how visitors find this portfolio and which pages they view. Use
+the report’s date range to compare activity across periods.
 
-## Live measurement
+```{=html}
+<!-- Paste the Looker Studio Embed URL into data-embed-url. -->
+<section id="portfolio-traffic-report" aria-label="GA4 portfolio traffic report" data-embed-url="https://datastudio.google.com/embed/reporting/dc4ca5c7-df0d-496c-87cf-0b113de7161f/page/kIV1C">
+  <p class="traffic-report-message" role="status">The portfolio traffic report is being prepared.</p>
+  <iframe
+    title="Portfolio traffic and engagement report"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    hidden>
+  </iframe>
+  <p class="traffic-report-link" hidden>
+    <a target="_blank" rel="noopener noreferrer">Open the report in a new tab</a>
+  </p>
+</section>
 
-This website uses Google Analytics 4 to collect visitor activity under
-measurement ID `G-PQNWM7YRW2`. The data is used to monitor the performance of
-the portfolio over time, including how people arrive, what they view, and
-whether they engage with more than one page.
+<style>
+#portfolio-traffic-report {
+  margin-block: 1.25rem .6rem;
+}
 
-### Performance scorecard
+#portfolio-traffic-report iframe:not([hidden]) {
+  display: block;
+  width: 100%;
+  height: clamp(30rem, 70vw, 50rem);
+  border: 1px solid #d9e2ec;
+  border-radius: .65rem;
+  background: #fff;
+}
 
-| Performance area | What it tells us | Useful signal |
-|---|---|---|
-| Reach | Whether the portfolio is being discovered | Users, sessions, and new users |
-| Acquisition | Which channels bring relevant visitors | Session source / medium and channel group |
-| Content | Which work earns attention | Views and landing pages by page path |
-| Engagement | Whether visitors find a reason to continue | Engaged sessions, engagement rate, and average engagement time |
-| Outcomes | Whether visitors take a useful next step | Résumé downloads and outbound link clicks |
+#portfolio-traffic-report .traffic-report-message {
+  padding: 1.2rem;
+  border: 1px solid #d9e2ec;
+  border-radius: .65rem;
+  background: #e9f5f3;
+}
 
-The scorecard is updated as visitors use the site. Results should be read over
-a consistent date range because a small portfolio can produce large percentage
-changes from only a few visits.
+#portfolio-traffic-report .traffic-report-link {
+  margin-block: .5rem 0;
+  text-align: right;
+}
+</style>
 
-> **Public reporting note:** Google Analytics data is private by default, so
-> this page explains the live measurement system rather than exposing individual
-> visitor data. A public Looker Studio report can be embedded here later if a
-> shareable dashboard is created.
+<script>
+(() => {
+  const report = document.getElementById("portfolio-traffic-report");
+  const embedUrl = report.dataset.embedUrl.trim();
+  if (!embedUrl) return;
 
-## Measurement framework
+  const message = report.querySelector(".traffic-report-message");
+  try {
+    const url = new URL(embedUrl);
+    const hosts = ["lookerstudio.google.com", "datastudio.google.com"];
+    if (url.protocol !== "https:" || !hosts.includes(url.hostname) ||
+        !url.pathname.startsWith("/embed/reporting/")) {
+      throw new Error("Expected a Looker Studio report embed URL");
+    }
 
-| Question | GA4 report | Measure |
-|---|---|---|
-| Where do visits originate? | Traffic acquisition | Sessions by session source / medium or default channel group |
-| Which content attracts attention? | Pages and screens | Views by page path, including project and résumé pages |
-| How engaged are visits? | Traffic acquisition | Engaged sessions and engagement rate |
+    const frame = report.querySelector("iframe");
+    const link = report.querySelector(".traffic-report-link");
+    frame.src = url.href;
+    link.querySelector("a").href = url.href;
+    message.hidden = true;
+    frame.hidden = false;
+    link.hidden = false;
+  } catch {
+    message.textContent = "The portfolio traffic report is currently unavailable.";
+  }
+})();
+</script>
+```
 
-## Decisions
-
-Compare acquisition channels within the same date range. Review traffic to
-featured projects and the résumé page to decide whether the homepage needs
-clearer links. Consider total session volume and collection dates when
-interpreting channel and page differences.
+Data comes from the Google Analytics 4 property for this portfolio.
+Figures reflect the reporting period shown and the GA4 connector’s
+refresh schedule.
